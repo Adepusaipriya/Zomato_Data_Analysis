@@ -1,0 +1,11 @@
+name,online_order,book_table,rate,votes,approx_cost(for two people),listed_in(type)
+Restaurant A,Yes,No,4.1/5,500,500,Delivery
+Restaurant B,No,Yes,3.8/5,300,800,Dine-out
+Restaurant C,Yes,No,NEW,0,300,Delivery
+Restaurant D,No,No,4.5/5,1200,1000,Dine-out
+Restaurant E,Yes,Yes,3.6/5,250,700,Cafes
+Restaurant F,Yes,No,4.2/5,600,600,Delivery
+Restaurant G,No,Yes,-,100,400,Buffet
+Restaurant H,Yes,No,4.0/5,450,900,Cafes
+Restaurant I,No,Yes,4.7/5,800,1500,Dine-out
+Restaurant J,Yes,No,3.9/5,350,750,Delivery
